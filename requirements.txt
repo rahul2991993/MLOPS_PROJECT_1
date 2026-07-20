@@ -1,0 +1,7 @@
+pandas
+NumPy
+scikit-learn
+google-cloud-storage
+PyYAML
+imbalanced-learn
+mlflow
